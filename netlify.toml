@@ -7,5 +7,5 @@ environment = { CONTEXT = "production" }
 
 [[redirects]]
 from = "/theme-selector"
-to = "/theme-selector.html"
-status = 200
+to = "/"
+status = 301
