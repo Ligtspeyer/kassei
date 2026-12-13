@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Tanzverein Kassei</title>
+    <title>Tanz mit mir</title>
     <meta
       name="description"
-      content="Herzlich Willkommen beim Tanzverein Kassei – Tanz im Freien, Gemeinschaft und Natur."
+      content="Tanzmitmir - zeitgenössische Tanzprojekte im öffentlichen und institutionellen Raum."
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -51,7 +51,7 @@ body { font-family: 'Inter', sans-serif; color: var(--text-primary); background:
 main { width: min(980px, calc(100% - 2rem)); margin: 0 auto; padding: 2.5rem 0 4rem; }
 .hero { text-align: center; padding: 3rem 0 2rem; }
 .hero h1 { font-family: 'Playfair Display', serif; font-size: clamp(2.4rem, 4vw, 3.6rem); color: var(--green-dark); margin-bottom: 0.75rem; opacity: 0; animation: fadeInUp 1.2s ease 0.2s forwards; }
-.intro-card { background: var(--bg-secondary); border-radius: 24px; overflow: hidden; box-shadow: 0 18px 40px var(--shadow-light); display: grid; grid-template-columns: 1fr 1fr; gap: 0; margin-bottom: 2.5rem; transition: transform 0.28s ease, box-shadow 0.28s ease, background-color 0.3s ease; }
+.intro-card { background: var(--bg-secondary); border-radius: 24px; overflow: hidden; box-shadow: 0 18px 40px var(--shadow-light); display: grid; grid-template-columns: 1fr; gap: 0; margin-bottom: 2.5rem; transition: transform 0.28s ease, box-shadow 0.28s ease, background-color 0.3s ease; }
 .intro-card:hover { transform: translateY(-6px); box-shadow: 0 26px 58px var(--shadow-light); }
 .intro-card figure { margin: 0; }
 .intro-card img { width: 100%; display: block; object-fit: cover; aspect-ratio: 3 / 2; }
@@ -424,10 +424,9 @@ input, textarea { width: 100%; border: 1px solid var(--border-light); border-rad
   <body>
     <div id="particles-js"></div>
     <div id="custom-cursor"></div>
-    <div class="top-strip">"Ohne Musik wäre das Leben ein Irrtum" F. Nietzsche</div>
 
     <header class="site-header">
-      <a class="brand" href="#home">Tanzverein Kassei</a>
+      <a class="brand" href="#home">Tanz mit mir</a>
       <div class="header-controls">
         <div class="theme-toggle-switch">
           <input type="checkbox" id="theme-toggle-checkbox" aria-label="Dunkle Ansicht umschalten" title="Dark Mode Toggle" />
@@ -437,143 +436,95 @@ input, textarea { width: 100%; border: 1px solid var(--border-light); border-rad
       </div>
       <nav class="nav-links" id="main-navigation">
         <a href="#home">Start</a>
-        <a href="#gallery">Bilder</a>
-        <a href="#schedule">Termine</a>
         <a href="#projects">Projekte</a>
         <a href="#contact">Kontakt</a>
+        <a href="#imprint">Impressum</a>
+        <a href="#privacy">Datenschutz</a>
       </nav>
     </header>
 
     <main id="home">
       <section class="hero">
-        <h1>Herzlich Willkommen auf der Website des Tanzvereins Kassei</h1>
+        <h1>Tanz mit mir</h1>
         <article class="intro-card">
-          <figure>
-            <img
-              src="https://picsum.photos/id/534/1200/800"
-              alt="Tanz im Freien unter Bäumen"
-              loading="lazy"
-            />
-          </figure>
           <div class="intro-text">
             <p>
-              Wir tanzen draußen an frischen Orten, genießen die Natur und freuen uns
-              über Menschen, die Bewegung mit Gemeinschaft verbinden möchten.
+              Unsere Aufgaben sind die Entwicklung, Organisation und Durchführung von zeitgenössischen Tanzprojekten.
+              Das Engagement für den zeitgenössischen Tanz ist unsere Kernaufgabe.
             </p>
             <p>
-              Auf dieser Seite findest du Bilder aus unserem Vereinsleben, aktuelle
-              Projekte und eine einfache Kontaktmöglichkeit.
+              Am liebsten nutzen wir für unsere Projekte den öffentlichen Raum, aber ausnahmsweise auch mal den institutionellen.
             </p>
-            <p class="signature">Tanzverein Kassei</p>
+            <p class="signature">Tanzmitmir ist Teil des Nonprofit-Vereins „Raumentwicklung Tanz“.</p>
           </div>
         </article>
       </section>
 
-      <section id="gallery" class="section">
-        <h2>Bilder</h2>
-        <div class="gallery-grid">
-          <article class="card image-card">
-            <img
-              src="https://picsum.photos/id/178/900/600"
-              alt="Grünes Tanzfeld im Freien"
-              loading="lazy"
-            />
-            <div class="card-content">
-              <h3>Outdoortanz</h3>
-              <p>Locker tanzen auf der Wiese, begleitet von sonnigen Momenten.</p>
-            </div>
-          </article>
-          <article class="card image-card">
-            <img
-              src="https://picsum.photos/id/522/900/600"
-              alt="Tanzgruppe im Park"
-              loading="lazy"
-            />
-            <div class="card-content">
-              <h3>Sommersession</h3>
-              <p>Musik, Bewegung und Austausch in natürlicher Umgebung.</p>
-            </div>
-          </article>
-          <article class="card image-card">
-            <img
-              src="https://picsum.photos/id/177/900/600"
-              alt="Tanzende Menschen unter Bäumen"
-              loading="lazy"
-            />
-            <div class="card-content">
-              <h3>Gemeinschaft</h3>
-              <p>Einfaches Vereinsleben mit guten Gesprächen und rhythmischem Spaß.</p>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section id="schedule" class="section">
-        <h2>Termine</h2>
-        <div class="events-grid">
-          <article class="card">
-            <h3>Parktanz</h3>
-            <p><strong>18. Juli</strong> · Gemeinsame Tanzrunde im Grünen ab 18:30 Uhr.</p>
-          </article>
-          <article class="card">
-            <h3>Sommerworkshop</h3>
-            <p><strong>25. Juli</strong> · Einführung in das Draußentanzen mit kleinen Choreografien.</p>
-          </article>
-          <article class="card">
-            <h3>Gartenabend</h3>
-            <p><strong>01. August</strong> · Entspannte Tanzsession mit Musik und Austausch.</p>
-          </article>
-        </div>
-      </section>
-
       <section id="projects" class="section">
-        <h2>Projekte</h2>
-        <div class="events-grid">
-          <article class="card">
-            <h3>Parktanz</h3>
-            <p><strong>18. Juli</strong> · Treffen im Grünen für Tanz und gemeinsame Bewegung.</p>
-          </article>
-          <article class="card">
-            <h3>Sommerworkshop</h3>
-            <p>Kleine Einheiten für Einsteiger und alle, die Tanz im Freien lieben.</p>
-          </article>
-          <article class="card">
-            <h3>Gartenabend</h3>
-            <p>Ein entspannter Ausklang mit Musik, Tanz und dem Gefühl von Freiheit.</p>
-          </article>
-        </div>
+        <h2>Tanzprojekte</h2>
+        <article class="card">
+          <h3>Aktuelle Entwicklung</h3>
+          <p>Aktuelle Entwicklung eines „Artist-in-Residence“-Programms. Update folgt demnächst.</p>
+        </article>
       </section>
 
       <section id="contact" class="section contact-section">
         <h2>Kontakt</h2>
         <div class="contact-grid">
-          <form class="card contact-form">
+          <form class="card contact-form" action="mailto:info@tanzmitmir.org" method="post" enctype="text/plain">
             <label>
               Name
-              <input type="text" placeholder="Dein Name" />
+              <input type="text" name="Name" placeholder="Dein Name" />
             </label>
             <label>
               E-Mail
-              <input type="email" placeholder="deine@email.de" />
+              <input type="email" name="E-Mail" placeholder="deine@email.de" />
             </label>
             <label>
               Nachricht
-              <textarea rows="5" placeholder="Wie können wir dir helfen?"></textarea>
+              <textarea name="Nachricht" rows="5" placeholder="Wie können wir dir helfen?"></textarea>
             </label>
             <button class="btn primary" type="submit">Senden</button>
           </form>
           <div class="card social-card">
             <h3>Kontakt</h3>
-            <p>kontakt@tanzverein-kassei.de</p>
-            <p>+49 170 5037748</p>
+            <p><a href="mailto:info@tanzmitmir.org">info@tanzmitmir.org</a></p>
+            <p><a href="tel:+4367763804033">+43 677 63804033</a></p>
           </div>
         </div>
+      </section>
+
+      <section id="imprint" class="section">
+        <h2>Impressum</h2>
+        <article class="card">
+          <h3>Inhaltlich verantwortlich:</h3>
+          <p>Raumentwicklung Tanz e. V.<br />Ludwig-von-Köchelplatz 2<br />3500 Krems<br /><a href="mailto:info@tanzmitmir.org">info@tanzmitmir.org</a></p>
+        </article>
+        <article class="card" style="margin-top: 1.5rem;">
+          <h3>Haftungsausschluss</h3>
+          <p>Wir sind bemüht, für die Richtigkeit und Aktualität aller auf dieser Webseite enthaltenen Informationen und Daten zu sorgen. Dennoch können wir keine Haftung für die Richtigkeit der zur Verfügung gestellten Informationen und Daten übernehmen. Für die Inhalte von Webseiten, zu denen wir verlinken, sind die Anbieter der verlinkten Webseiten selbst verantwortlich.</p>
+        </article>
+      </section>
+
+      <section id="privacy" class="section">
+        <h2>Datenschutz</h2>
+        <article class="card">
+          <h3>Kontakt</h3>
+          <p>Für Anfragen, Anmeldungen und die Datenverarbeitung verantwortlich: Raumentwicklung Tanz e.V., Ludwig-von-Köchelplatz 2, 3500 Krems an der Donau, Österreich.</p>
+          <h3 style="margin-top: 1.25rem;">Datenerhebung/-verwendung</h3>
+          <p>Wir speichern und erfassen direkt über diese Website keine personenbezogenen Daten! Namen, E-Mail-Adressen, Telefonnummern usw. werden nur erfasst, wenn sie uns freiwillig im Rahmen konkreter Nutzungsvorgänge (Anfragen oder Anmeldungen über unsere Kontaktmöglichkeit) oder schriftlich per E-Mail an <a href="mailto:info@tanzmitmir.org">info@tanzmitmir.org</a> zur Verfügung gestellt werden. Für eine reibungslose Bearbeitung werden Kontaktdaten gespeichert, um auf Ihre Anfrage zurückzugreifen. Raumentwicklung Tanz e.V. gibt personenbezogene Daten nicht an Dritte weiter. Eine Verwendung für andere Zwecke erfolgt nicht ohne Ihre ausdrückliche Zustimmung.</p>
+          <p>Wir weisen darauf hin, dass die Datenübertragung im Internet (z. B. via E-Mail) weitgehend ungesichert erfolgt und somit Daten nicht gänzlich vor Dritten geschützt werden können.</p>
+          <h3 style="margin-top: 1.25rem;">Zugriffdaten</h3>
+          <p>Bei jedem Zugriff auf die Website werden durch den jeweiligen Internetbrowser Daten wie Datum, Uhrzeit, IP-Adresse und Browsertyp erhoben. Diese Daten werden von uns nicht mit anderen Datenquellen abgeglichen oder zusammengeführt.</p>
+          <h3 style="margin-top: 1.25rem;">Ihre Rechte</h3>
+          <p>Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Datenübertragbarkeit, Widerruf und Widerspruch. Auf Anfrage erhalten Sie Auskunft darüber, ob und welche Daten wir von Ihnen gespeichert haben und in welchem Umfang diese verwendet werden.</p>
+        </article>
       </section>
     </main>
 
     <footer class="site-footer">
-      <p>Copyright © Tanzverein Kassei</p>
-      <p>+49 170 5037748</p>
+      <p>Copyright © Tanz mit mir</p>
+      <p><a href="mailto:info@tanzmitmir.org">info@tanzmitmir.org</a></p>
     </footer>
 
     <script>
